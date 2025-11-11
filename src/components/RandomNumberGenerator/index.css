@@ -1,0 +1,46 @@
+.random-num-generate-bg{
+    height:100vh;
+    background-image: url("https://assets.ccbp.in/frontend/react-js/random-no-generator-bg.png");
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+.showNum{
+    color: #0b69ff;
+    font-size:30px;
+    font-weight:bold;
+    font-family:'roboto'
+}
+.random-number-heading{
+  color: #0b69ff;
+  font-size:25px;
+  font-weight:bold;
+  font-family:'roboto';
+}
+.desc{
+  color: #333333;
+  font-size:20px;
+  font-weight:bold;
+  font-family:'roboto';
+}
+.generate-btn{
+    padding-left:15px;
+    padding-right: 15px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border-radius:10px;
+    background-color:#0b69ff ;
+    color:#ffffff;
+    font-weight:bold;
+    border:none;
+}
+.random-generate-card{
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding:20px;
+    width:50%;
+    align-self: center;
+    box-shadow: 0 0 10px rgba(0, 150, 255, 0.3);
+   transition: all 0.3s ease;
+}
